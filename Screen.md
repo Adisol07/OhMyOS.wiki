@@ -1,4 +1,4 @@
-# Screen
+# Screen component
 > This wiki page is for how to use the crossplatform Screen component
 
 ## How to get screen height?
