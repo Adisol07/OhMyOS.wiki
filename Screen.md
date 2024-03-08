@@ -1,5 +1,5 @@
 # Screen
-> This wiki page is for the crossplatform Screen component
+> This wiki page is for how to use the crossplatform Screen component
 
 ## How to get screen height?
 You can use Height variable in screen component<br>
